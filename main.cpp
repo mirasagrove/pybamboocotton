@@ -24,13 +24,6 @@ void sort_small() {
     (void)values[0];
 }
 
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -39,17 +32,16 @@ void sum_pair() {
 }
 
 extern "C" int lunar_spruce();
-extern "C" void verdant_canyon();
-extern "C" void brisk_maple();
-extern "C" void golden_willow();
+extern "C" void golden_kite();
+extern "C" void misty_thorn();
+extern "C" void vivid_boulder();
 
 int main() {
     gcd_triple();
     sort_small();
-    count_zeros();
     sum_pair();
-    verdant_canyon();
-    brisk_maple();
-    golden_willow();
+    golden_kite();
+    misty_thorn();
+    vivid_boulder();
     return lunar_spruce();
 }
